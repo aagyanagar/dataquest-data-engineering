@@ -49,12 +49,12 @@ row_5 = ['Pandora - Music & Radio', 0.0, 'USD', 1126879, 4.0]
 app_data_set = [row_1,row_2,row_3,row_4,row_5]
 avg_rating = (row_1[-1] + row_2[-1] + row_3[-1] + row_4[-1] + row_5[-1] )/ 5
 
-opened_file = open("AppleStore.csv")
+opened_file = open("AppleStore.csv", encoding="utf-8")
 read_file = opened_file.read()
 print(read_file[:300])
 opened_file.close()
 
-opened_file = open("AppleStore.csv")
+opened_file = open("AppleStore.csv", encoding="utf-8")
 read_file = opened_file.read()
 new_line_split = read_file.split("\n")
 opened_file.close()
@@ -78,7 +78,7 @@ for row in first_three:
 
 print(first_three)
 
-opened_file = open("AppleStore.csv")
+opened_file = open("AppleStore.csv", encoding="utf-8")
 from csv import reader
 read_file = reader(opened_file)
 apps_data = list(read_file)
@@ -87,7 +87,7 @@ print(len(apps_data))
 print(apps_data[:1])
 print(apps_data[:2])
 
-opened_file = open("AppleStore.csv")
+opened_file = open("AppleStore.csv", encoding="utf-8")
 rating_sum = 0
 from csv import reader
 read_file = reader(opened_file)
@@ -100,7 +100,7 @@ print(rating_sum)
 avg_rating = rating_sum/7196
 print(avg_rating)
 
-opened_file = open("AppleStore.csv")
+opened_file = open("AppleStore.csv", encoding="utf-8")
 from csv import reader
 read_file = reader(opened_file)
 apps_data = list(read_file)
